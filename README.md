@@ -17,13 +17,13 @@
 <!-- WEEKLY_TERM_START -->
 <div align="center">
   <blockquote>
-    <strong>Term: Variable</strong>
-<br><small><strong>Description:</strong> A named storage location in memory that holds a value which can be changed during program execution.</small>
-<br><small><strong>Translate(RU):</strong> Переменная — именованное место в памяти, хранящее значение, которое может изменяться во время выполнения программы.</small>
-<br><small><strong>Reference:</strong> <a href="https://en.wikipedia.org/wiki/Variable_(computer_science)" target="_blank">Learn more</a></small>
+    <strong>Term: Virtual Method</strong>
+<br><small><strong>Description:</strong> A method that can be overridden in a derived class to provide specific implementation.</small>
+<br><small><strong>Translate(RU):</strong> Виртуальный метод — метод, который может быть переопределён в производном классе для предоставления специфической реализации.</small>
+<br><small><strong>Reference:</strong> <a href="https://en.wikipedia.org/wiki/Virtual_function" target="_blank">Learn more</a></small>
 <br>
-<br><pre><code>int age = 25;</code></pre>
-<!-- Updated: 2026-11-22 -->
+<br><pre><code>public virtual void Draw() { Console.WriteLine("Base drawing"); }</code></pre>
+<!-- Updated: 2026-11-29 -->
   </blockquote>
 </div>
 <!-- WEEKLY_TERM_END -->
