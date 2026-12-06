@@ -17,13 +17,13 @@
 <!-- WEEKLY_TERM_START -->
 <div align="center">
   <blockquote>
-    <strong>Term: Virtual Method</strong>
-<br><small><strong>Description:</strong> A method that can be overridden in a derived class to provide specific implementation.</small>
-<br><small><strong>Translate(RU):</strong> Виртуальный метод — метод, который может быть переопределён в производном классе для предоставления специфической реализации.</small>
-<br><small><strong>Reference:</strong> <a href="https://en.wikipedia.org/wiki/Virtual_function" target="_blank">Learn more</a></small>
+    <strong>Term: Web API</strong>
+<br><small><strong>Description:</strong> An application programming interface that enables communication between software systems over the web using standard protocols like HTTP.</small>
+<br><small><strong>Translate(RU):</strong> Web API — интерфейс прикладного программирования, обеспечивающий взаимодействие между программными системами через веб с использованием стандартных протоколов, таких как HTTP.</small>
+<br><small><strong>Reference:</strong> <a href="https://en.wikipedia.org/wiki/Web_API" target="_blank">Learn more</a></small>
 <br>
-<br><pre><code>public virtual void Draw() { Console.WriteLine("Base drawing"); }</code></pre>
-<!-- Updated: 2026-11-29 -->
+<br><pre><code>[ApiController] [Route("[controller]")] public class ItemsController : ControllerBase { [HttpGet] public IActionResult Get() =&gt; Ok(items); }</code></pre>
+<!-- Updated: 2026-12-06 -->
   </blockquote>
 </div>
 <!-- WEEKLY_TERM_END -->
