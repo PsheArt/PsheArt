@@ -17,13 +17,13 @@
 <!-- WEEKLY_TERM_START -->
 <div align="center">
   <blockquote>
-    <strong>Term: Web API</strong>
-<br><small><strong>Description:</strong> An application programming interface that enables communication between software systems over the web using standard protocols like HTTP.</small>
-<br><small><strong>Translate(RU):</strong> Web API — интерфейс прикладного программирования, обеспечивающий взаимодействие между программными системами через веб с использованием стандартных протоколов, таких как HTTP.</small>
-<br><small><strong>Reference:</strong> <a href="https://en.wikipedia.org/wiki/Web_API" target="_blank">Learn more</a></small>
+    <strong>Term: YAML</strong>
+<br><small><strong>Description:</strong> A human-readable data serialization format commonly used for configuration files and data exchange.</small>
+<br><small><strong>Translate(RU):</strong> YAML — человекочитаемый формат сериализации данных, часто используемый для файлов конфигурации и обмена данными.</small>
+<br><small><strong>Reference:</strong> <a href="https://en.wikipedia.org/wiki/YAML" target="_blank">Learn more</a></small>
 <br>
-<br><pre><code>[ApiController] [Route("[controller]")] public class ItemsController : ControllerBase { [HttpGet] public IActionResult Get() =&gt; Ok(items); }</code></pre>
-<!-- Updated: 2026-12-06 -->
+<br><pre><code>// В C# используется через библиотеки, например YamlDotNet: var obj = deserializer.Deserialize&lt;MyClass&gt;(yaml);</code></pre>
+<!-- Updated: 2026-12-13 -->
   </blockquote>
 </div>
 <!-- WEEKLY_TERM_END -->
