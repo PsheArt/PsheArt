@@ -17,13 +17,13 @@
 <!-- WEEKLY_TERM_START -->
 <div align="center">
   <blockquote>
-    <strong>Term: YAML</strong>
-<br><small><strong>Description:</strong> A human-readable data serialization format commonly used for configuration files and data exchange.</small>
-<br><small><strong>Translate(RU):</strong> YAML — человекочитаемый формат сериализации данных, часто используемый для файлов конфигурации и обмена данными.</small>
-<br><small><strong>Reference:</strong> <a href="https://en.wikipedia.org/wiki/YAML" target="_blank">Learn more</a></small>
+    <strong>Term: Zero-based Indexing</strong>
+<br><small><strong>Description:</strong> A numbering system in which the first element of a sequence is assigned the index 0.</small>
+<br><small><strong>Translate(RU):</strong> Индексация с нуля — система нумерации, в которой первому элементу последовательности присваивается индекс 0.</small>
+<br><small><strong>Reference:</strong> <a href="https://en.wikipedia.org/wiki/Zero-based_numbering" target="_blank">Learn more</a></small>
 <br>
-<br><pre><code>// В C# используется через библиотеки, например YamlDotNet: var obj = deserializer.Deserialize&lt;MyClass&gt;(yaml);</code></pre>
-<!-- Updated: 2026-12-13 -->
+<br><pre><code>int first = array[0];</code></pre>
+<!-- Updated: 2026-12-20 -->
   </blockquote>
 </div>
 <!-- WEEKLY_TERM_END -->
