@@ -17,13 +17,13 @@
 <!-- WEEKLY_TERM_START -->
 <div align="center">
   <blockquote>
-    <strong>Term: Zero-based Indexing</strong>
-<br><small><strong>Description:</strong> A numbering system in which the first element of a sequence is assigned the index 0.</small>
-<br><small><strong>Translate(RU):</strong> Индексация с нуля — система нумерации, в которой первому элементу последовательности присваивается индекс 0.</small>
-<br><small><strong>Reference:</strong> <a href="https://en.wikipedia.org/wiki/Zero-based_numbering" target="_blank">Learn more</a></small>
+    <strong>Term: Zip</strong>
+<br><small><strong>Description:</strong> An operation that combines two sequences into a single sequence by pairing corresponding elements.</small>
+<br><small><strong>Translate(RU):</strong> Zip — операция, объединяющая две последовательности в одну путём сопоставления соответствующих элементов.</small>
+<br><small><strong>Reference:</strong> <a href="https://en.wikipedia.org/wiki/Zip_(computer_science)" target="_blank">Learn more</a></small>
 <br>
-<br><pre><code>int first = array[0];</code></pre>
-<!-- Updated: 2026-12-20 -->
+<br><pre><code>var zipped = list1.Zip(list2, (a, b) =&gt; new { a, b });</code></pre>
+<!-- Updated: 2026-12-27 -->
   </blockquote>
 </div>
 <!-- WEEKLY_TERM_END -->
