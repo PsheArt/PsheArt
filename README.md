@@ -17,13 +17,13 @@
 <!-- WEEKLY_TERM_START -->
 <div align="center">
   <blockquote>
-    <strong>Term: Zip</strong>
-<br><small><strong>Description:</strong> An operation that combines two sequences into a single sequence by pairing corresponding elements.</small>
-<br><small><strong>Translate(RU):</strong> Zip — операция, объединяющая две последовательности в одну путём сопоставления соответствующих элементов.</small>
-<br><small><strong>Reference:</strong> <a href="https://en.wikipedia.org/wiki/Zip_(computer_science)" target="_blank">Learn more</a></small>
+    <strong>Term: Abstraction</strong>
+<br><small><strong>Description:</strong> The concept of hiding the complex implementation details and showing only the essential features of an object.</small>
+<br><small><strong>Translate(RU):</strong> Абстракция: концепция сокрытия сложных деталь implementations и показа только существенных характеристик объекта.</small>
+<br><small><strong>Reference:</strong> <a href="https://en.wikipedia.org/wiki/Abstraction_(computer_science)" target="_blank">Learn more</a></small>
 <br>
-<br><pre><code>var zipped = list1.Zip(list2, (a, b) =&gt; new { a, b });</code></pre>
-<!-- Updated: 2026-12-27 -->
+<br><pre><code>public abstract class Animal { public abstract void MakeSound(); }</code></pre>
+<!-- Updated: 2027-01-01 -->
   </blockquote>
 </div>
 <!-- WEEKLY_TERM_END -->
